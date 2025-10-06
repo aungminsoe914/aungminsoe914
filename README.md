@@ -45,7 +45,7 @@ I am **Aung Min Soe**, a professional **Full-Stack Developer** passionate about 
 - Software Architecture & Best Practices  
 
 ### 📫 How to Reach Me
-- Email: `your.email@example.com`  
+- Email: `aungminsoe914@gmail.com`  
 - GitHub: [github.com/aungminsoe914](https://github.com/aungminsoe914)  
 
 ### ⚡ Fun Fact
